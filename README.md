@@ -1,4 +1,4 @@
-# supertake-prospects
+# supertake
 
 Who should be [Supertake](https://supertake.com)'s first takemakers? A small, rerunnable model built for my general-interest application to Supertake (Siddhant Tiwary, [siddhanttiwary.com](https://siddhanttiwary.com)).
 

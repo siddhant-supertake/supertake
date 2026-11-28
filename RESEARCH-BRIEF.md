@@ -9,7 +9,7 @@ supertake.com: "AI that turns your ideas into investments." You write a belief i
 A take is cheap to tweet and expensive to back. Best first takemakers = people who ALREADY publish dated, investable, thematic theses weekly to a large retail-leaning audience, with no public scoreboard of their calls and no fund/RIA/sell-side conflict.
 Test: "Could this person's last five posts become a basket of stocks their audience would follow?"
 
-## Output: one JSON object per line, fields exactly (read /Users/siddhanttiwary/Downloads/supertake-prospects/prospects/model.py)
+## Output: one JSON object per line, fields exactly (read /Users/siddhanttiwary/Downloads/supertake/prospects/model.py)
 person, handle_or_site, segment, what_they_write, example_take, investable, audience, audience_note, cadence, dated_calls, conflict, retail_overlap, scoreboard_gap, warm_path, why_now, first_note, sources
 
 - segment: newsletter, podcast, fintwit, youtube, vc-operator, forecaster, sector-expert
@@ -22,6 +22,6 @@ person, handle_or_site, segment, what_they_write, example_take, investable, audi
 - sources: URLs proving who they are, their audience number, and the example take.
 
 ## Skip
-People in /Users/siddhanttiwary/Downloads/supertake-prospects/data/exclusions.json, anyone already on the Supertake leaderboard, registered advisers/fund managers/sell-side analysts, pure crypto-only voices, and anyone whose content is mainly trading signals or paid stock tips (pump-adjacent).
+People in /Users/siddhanttiwary/Downloads/supertake/data/exclusions.json, anyone already on the Supertake leaderboard, registered advisers/fund managers/sell-side analysts, pure crypto-only voices, and anyone whose content is mainly trading signals or paid stock tips (pump-adjacent).
 
 Aim for 12-15 well-sourced rows. Leave fields null rather than guess. Write rows to the file named in your task, then reply with a 5-line summary.
