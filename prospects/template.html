@@ -1,0 +1,65 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@page { size: letter landscape; margin: 0.3in; }
+body { font-family: -apple-system, Helvetica, Arial, sans-serif; color:#14161A; font-size:5.7pt; margin:0; }
+.pg1 { page-break-after: always; font-size:8.6pt; line-height:1.35; }
+.pg1 h1 { font-size:20pt; margin:0 0 4px; letter-spacing:-.01em; }
+.kicker { font-size:8pt; color:#666; margin:0 0 12px; }
+.test { font-size:11.5pt; margin:0 0 14px; color:#333; } .test b { color:#14161A; }
+.cols { display:flex; gap:18px; } .col { flex:1; }
+h2 { font-size:9pt; text-transform:uppercase; letter-spacing:.06em; color:#555; border-bottom:1.2px solid #14161A; padding-bottom:2px; margin:0 0 6px; }
+.why p { margin:0 0 7px; } .why b { display:block; }
+.score td { padding:2px 4px; font-size:8.2pt; border-bottom:0.5px solid #ddd; } .score td.p { text-align:right; font-weight:700; width:34px; }
+.funnel { display:flex; gap:6px; margin:4px 0 10px; } .funnel div { flex:1; background:#EEF1F4; padding:6px; text-align:center; font-size:7.6pt; color:#444; } .funnel b { display:block; font-size:13pt; color:#14161A; }
+.week p { margin:0 0 5px; }
+h1.l { font-size:12.5pt; margin:0 0 2px; } .sub { font-size:7.8pt; color:#444; margin:0 0 4px; }
+table.list { width:100%; border-collapse:collapse; table-layout:fixed; }
+.list th { text-align:left; font-size:6.6pt; text-transform:uppercase; letter-spacing:.04em; color:#555; border-bottom:1.2px solid #14161A; padding:2px 4px; }
+.list td { vertical-align:top; padding:1px 4px; border-bottom:0.5px solid #ddd; line-height:1.1; }
+tr.g td { background:#EEF1F4; font-weight:700; font-size:7.2pt; padding:2.5px 4px; border-bottom:none; }
+.n { color:#888; } .m { color:#555; } .q { font-style:italic; } .s { text-align:center; font-weight:700; }
+.st { color:#14161A; font-weight:600; } .w { color:#2b6; }
+.foot { margin-top:4px; font-size:6.6pt; color:#444; }
+</style></head><body>
+<div class="pg1">
+<h1>A take is cheap to tweet and expensive to back.</h1>
+<p class="kicker">Siddhant Tiwary · siddhanttiwary.com · Open application to Supertake: Growth Associate (Takemaker Supply) · Nov 2026</p>
+<p class="test">So the question that finds Supertake's first takemakers: <b>could this person's last five posts become a basket of stocks their audience would follow?</b></p>
+<div class="cols">
+<div class="col why"><h2>Why that test works</h2>
+<p><b>1. Cheap talk vs costly signals.</b>A post costs nothing, so readers can't tell skill from noise. A public portfolio with a running return is a signal that's costly to fake, so the most skilled writers gain the most from being scored.</p>
+<p><b>2. Supply drives the network.</b>Followers come for takes, and takes come from people who already have followers. Recruiting 100 proven voices beats buying 100,000 cold signups.</p>
+<p><b>3. Investability is the filter.</b>A take has to map to listed stocks today, so thematic, sector and macro writers fit first. Crypto and prediction-market voices fit as those markets launch.</p>
+<p><b>4. Conflicts kill it.</b>Registered advisers, fund managers and sell-side analysts face limits on public calls. Independent writers, operators and VCs, who can't trade public themes with their fund, don't.</p>
+</div>
+<div class="col"><h2>The scoring model (out of 100)</h2>
+<table class="score">
+<tr><td>Takes map cleanly to US stocks (partial 15)</td><td class="p">25</td></tr>
+<tr><td>Audience: 100K+ 20, 25K+ 15, 5K+ 10</td><td class="p">20</td></tr>
+<tr><td>Publishes weekly (monthly 6)</td><td class="p">10</td></tr>
+<tr><td>Makes specific, dated calls</td><td class="p">10</td></tr>
+<tr><td>No fund, RIA or sell-side conflict</td><td class="p">10</td></tr>
+<tr><td>Audience overlaps retail / Robinhood / Coinbase</td><td class="p">10</td></tr>
+<tr><td>No public scoreboard of their calls yet</td><td class="p">10</td></tr>
+<tr><td>Warm path (USV, Coinbase, Anchor, Adjacent)</td><td class="p">5</td></tr>
+</table>
+<p style="font-size:7.6pt;color:#555;margin:4px 0 10px">Excluded: Supertake's team and backers, registered advisers and fund managers, paid stock-tip and crypto-only accounts.</p>
+<h2>How I found them</h2>
+<div class="funnel"><div><b>{{VERIFIED}}</b>public voices checked against their own posts</div><div><b>{{N}}</b>best fits, next page</div><div><b>{{GAP}}</b>of the {{N}} have no public scoreboard today</div></div>
+</div>
+<div class="col week"><h2>What I'd do in week one</h2>
+<p><b>Mon:</b> turn the top 10 takemakers' most recent thesis into a Practice Mode portfolio, so each pitch shows their own idea already live.</p>
+<p><b>Tue–Wed:</b> send the {{TOPA}} tier-A notes with a link to that portfolio and its return since the post's date.</p>
+<p><b>Thu:</b> pitch two podcasts to run a "take vs take" segment scored on the Supertake leaderboard.</p>
+<p><b>Fri:</b> re-score with replies, track which segment's takes get forked most, and double down there.</p>
+<p style="margin-top:10px;color:#444">Model, data and sources: github.com/siddhanttiwary25-eng/supertake-prospects. Rerunning it takes one command.</p>
+</div>
+</div>
+</div>
+<h1 class="l">{{N}} takemakers whose takes deserve a scoreboard</h1>
+<p class="sub">Ranked by the model on page 1. Each take is quoted from their own post (sources in the repo). First notes are written as a Supertake associate.</p>
+<table class="list"><colgroup><col style="width:2.3%"><col style="width:12%"><col style="width:8%"><col style="width:30%"><col style="width:37%"><col style="width:4.7%"></colgroup>
+<tr><th>#</th><th>Person</th><th>Audience</th><th>What they write · a recent take</th><th>First note I'd send</th><th>Fit</th></tr>
+{{ROWS}}
+</table>
+<p class="foot">A = 75+, B = 60–74. Nothing here has been sent to anyone.</p>
+</body></html>
